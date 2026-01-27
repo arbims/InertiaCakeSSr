@@ -1,0 +1,7 @@
+{
+  "js/ssr.jsx": {
+    "file": "ssr.js",
+    "isEntry": true,
+    "src": "js/ssr.jsx"
+  }
+}

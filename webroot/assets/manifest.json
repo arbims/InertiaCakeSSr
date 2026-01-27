@@ -1,0 +1,10 @@
+{
+  "js/main.jsx": {
+    "css": [
+      "main-efff7e05.css"
+    ],
+    "file": "main.jsx.js",
+    "isEntry": true,
+    "src": "js/main.jsx"
+  }
+}
